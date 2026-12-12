@@ -84,3 +84,13 @@ their state and session; a new scan after restoration worked. See
 [PROCESS-DEATH-VERIFICATION.md](PROCESS-DEATH-VERIFICATION.md). Actual low-memory
 pressure, reboots, manufacturer background restrictions and other Android
 versions remain untested.
+
+## Dokumentationsabgleich (12.12.2026)
+
+**Repository-Zweck:** Projekt 02 · Maximum Spyware — Offline-Android-Satire mit simulierten Überwachungsscans. Keine echte Überwachung; getrenntes Testanzeigenprofil.
+
+**Erfasste Sprachen:** Java, Kotlin, PowerShell, JavaScript. Der Dateibaum enthält 64 Dateien. Dies ist eine Bestandsaufnahme, kein Build- oder Laufzeitnachweis.
+
+**Plattformen:** Die oben dokumentierten Ziele und Einschränkungen bleiben maßgeblich; keine pauschale Flutter-Migration oder zusätzliche Plattformfreigabe.
+
+**Website/Hosting:** Keine Homepage in den Repository-Metadaten eingetragen; bestehende Hosting-Angaben oben bleiben maßgeblich.
